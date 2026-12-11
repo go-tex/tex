@@ -3,8 +3,8 @@ module github.com/go-tex/tex
 go 1.27.1
 
 require (
-	github.com/go-tex/math v0.67.0
-	golang.org/x/text v0.44.0
+	github.com/go-tex/math v0.68.0
+	golang.org/x/text v0.45.0
 )
 
 require (
