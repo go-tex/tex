@@ -5,12 +5,12 @@ github.com/dsnet/compress v0.0.2-0.20230904184137-39efe44ab707/go.mod h1:qssHWj6
 github.com/dsnet/golib v0.0.0-20171103203638-1ea166775780/go.mod h1:Lj+Z9rebOhdfkVLjJ8T6VcRQv3SXugXy999NBtR9aFY=
 github.com/go-opentype/opentype v0.27.0 h1:5L8QXgt1FVsdLvzNf0P1mTJTW0UOKqyaea9QpiBB47E=
 github.com/go-opentype/opentype v0.27.0/go.mod h1:xzFnB0oUWXuU1AxQl0CgtQpV8iWY7f5/RRGc9diiBZs=
-github.com/go-tex/math v0.67.0 h1:9prg8T24nGhjQC2DhJhZ1wSgVfbh7bjiG9rGqAQ+0Z0=
-github.com/go-tex/math v0.67.0/go.mod h1:Wn/mxUr7OlSc8EeID1k6yA2Nw8Xpay7g5smKuyIKUv4=
+github.com/go-tex/math v0.68.0 h1:1P5gJb/Lcu2V03W39MyPsYFFtVOM3XuFmCebGljPw3w=
+github.com/go-tex/math v0.68.0/go.mod h1:Wn/mxUr7OlSc8EeID1k6yA2Nw8Xpay7g5smKuyIKUv4=
 github.com/google/go-cmp v0.5.5/go.mod h1:v8dTdLbMG2kIc/vJvl+f65V22dbkXbowE6jgT/gNBxE=
 github.com/klauspost/compress v1.4.1/go.mod h1:RyIbtBH6LamlWaDj8nUwkbUhJ87Yi3uG0guNDohfE1A=
 github.com/klauspost/cpuid v1.2.0/go.mod h1:Pj4uuM528wm8OyEC2QMXAi2YiTZ96dNQPGgoMS4s3ek=
 github.com/ulikunitz/xz v0.5.8/go.mod h1:nbz6k7qbPmH4IRqmfOplQw/tblSgqTqBwxkY0oWt/14=
-golang.org/x/text v0.44.0 h1:YItdp/mQNGnsmrgpcdA5yQ3bnRxCfo/Tj/iByGW9GGo=
-golang.org/x/text v0.44.0/go.mod h1:S4FR1waQ9LbjQTls97SyRjDaUUVkaM+cXwwuG/G+MwY=
+golang.org/x/text v0.45.0 h1:cld7bVBlRl50y3P0xk8sJHwwJGrV9w1Nl2dBJV9SHvs=
+golang.org/x/text v0.45.0/go.mod h1:HyjXI45nxFL2/k49Jgo8aVuS9htpab6JRFtRaNntmaU=
 golang.org/x/xerrors v0.0.0-20191204190536-9bdfabe68543/go.mod h1:I/5z698sn9Ka8TeJc9MKroUUfqBBauWjQqLJ2OPfmY0=
